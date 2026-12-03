@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-01T17:13:50.253Z",
+  "fetchedAt": "2026-12-03T02:04:30.237Z",
   "files": [
     {
       "path": "nssdc/index.html",
@@ -222,5 +222,5 @@
       "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20pl_name%2Chostname%2Cpl_letter%2Csy_snum%2Csy_pnum%2Csy_mnum%2Csy_dist%2Csy_dist_reflink%2Cdisc_year%2Cdiscoverymethod%2Cdisc_facility%2Cdisc_refname%2Cpl_controv_flag%2Ctran_flag%2Crv_flag%2Cpl_orbper%2Cpl_orbperlim%2Cpl_orbper_reflink%2Cpl_orbsmax%2Cpl_orbsmaxlim%2Cpl_orbsmax_reflink%2Cpl_rade%2Cpl_radelim%2Cpl_radeerr1%2Cpl_radeerr2%2Cpl_rade_reflink%2Cpl_bmasse%2Cpl_bmasselim%2Cpl_bmassprov%2Cpl_bmasse_reflink%2Cpl_dens%2Cpl_dens_reflink%2Cpl_orbeccen%2Cpl_orbeccenlim%2Cpl_orbeccen_reflink%2Cpl_insol%2Cpl_insollim%2Cpl_insol_reflink%2Cpl_eqt%2Cpl_eqtlim%2Cpl_eqt_reflink%2Cpl_orbincl%2Cpl_trueobliq%2Cst_spectype%2Cst_teff%2Cst_teff_reflink%2Cst_rad%2Cst_mass%2Cst_lum%2Cst_lum_reflink%2Cst_age%2Cst_met%2Cpl_nobs_jwst_tran%2Cpl_nobs_jwst_e%2Cpl_nobs_jwst_pc%2Cpl_ntranspec%20from%20pscomppars&format=csv"
     }
   ],
-  "date": "2026-11-01"
+  "date": "2026-12-03"
 }

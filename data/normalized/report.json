@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-11-01T17:13:50.253Z",
-  "normalizedAt": "2026-11-05T00:06:19.141Z",
-  "total": 7246,
+  "fetchedAt": "2026-12-03T02:04:30.237Z",
+  "normalizedAt": "2026-12-03T02:05:24.314Z",
+  "total": 7270,
   "byCategory": {
     "star": 1,
     "planet": 8,
     "dwarf": 5,
     "moon": 461,
-    "small": 308,
+    "small": 310,
     "comet": 12,
-    "exoplanet": 6451
+    "exoplanet": 6473
   },
-  "systems": 4848,
+  "systems": 4866,
   "moonCountsJpl": {
     "mars": 2,
     "jupiter": 115,
@@ -21,10 +21,10 @@
     "pluto": 5,
     "earth": 1
   },
-  "equipmentUndetermined": 3537,
-  "hzInside": 197,
-  "hzUnknown": 376,
-  "esiAvailable": 6413,
+  "equipmentUndetermined": 3541,
+  "hzInside": 196,
+  "hzUnknown": 381,
+  "esiAvailable": 6431,
   "curated": 50,
-  "sources": 2150
+  "sources": 2166
 }
